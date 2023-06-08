@@ -1,4 +1,6 @@
 ## Analyseren
+
+### Bedrijf
 De Correspondent is een van de snelstgroeiende journalistieke platforms van Nederland. Met meer dan 70.000 leden staat De Correspondent voor een nieuw soort journalistiek die niet meegaat in mediahypes, maar diepgravende verhalen maakt die helpen de wereld beter te begrijpen.
 
 Correspondenten voorzien het nieuws van context en gaan voorbij aan de waan van de dag. Zij schrijven, met hulp van de expertise van leden, over de grote thema’s van deze tijd. Van klimaatverandering tot de toekomst van de zorg en van migratie tot modern verzet.
