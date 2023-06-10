@@ -50,6 +50,32 @@ app.get('/', (request, response) => {
 ```
 Vanuit de server stuur ik een veriable "message" mee. Dit wordt door EJS weer opgepakt en zo kan je via elke route een ander bericht meegeven. Dit kan je dus ook voor headings, logo enz doen.
 
+Ook iets nieuws voor mij is de darkmode optie. De applicatie leest vanuit de systeeminstellingen van je apparaat af of je dark of lightmode gebruikt. Doormiddel van deze javascript code heb ik dit mogenlijk gemaakt:
+```javascript
+// Dark and light mode logic
+const prefersDarkMode = window.matchMedia('(prefers-color-scheme: dark)');
+
+function toggleDarkMode(e) {
+  const html = document.querySelector('html');
+  if (e.matches) {
+    html.classList.add('dark-mode');
+    html.classList.remove('light-mode');
+  } else {
+    html.classList.add('light-mode');
+    html.classList.remove('dark-mode');
+  }
+}
+
+toggleDarkMode(prefersDarkMode);
+prefersDarkMode.addListener(toggleDarkMode);
+
+// Add event listener to the back button
+document.querySelector('.back-button').addEventListener('click', function() {
+  // Go back to the previous page
+  window.history.back();
+});
+```
+
 #### Data
 Ik heb de data ingeladen via de aangeleverde JSON bestanden. De data werkt nog niet volledig omdat we te maken hebben met meerdere relaties binnen meerdere JSON bestanden. Ik kan echter wel alle titels inladen en doormiddel van een slug kan ik de juiste "detail" pagina voor een podcast in EJS genereren. 
 
