@@ -56,7 +56,27 @@ fetchJson(collectionsJson).then((data) => {
   response.render("index", {...data, message});
 });
 ```
-En doormiddel van `javascript<a id="<%= collection.attributes.slug %>" href="/collection/<%= collection.attributes.slug %>" class="horizontal-flex-item">`
+En doormiddel van `<a id="<%= collection.attributes.slug %>" href="/collection/<%= collection.attributes.slug %>" class="horizontal-flex-item">` kan ik aan de serverkand de url zo generen met de juiste data:
+```javascript
+// Create a route for the collection page
+app.get('/collection/:slug', (request, response) => {
+  const slug = request.params.slug;
+
+  // Fetch the data from the URL
+  fetchJson(collectionsJson).then((data) => {
+    // Access the 'data' property of the object
+    const collections = data.data;
+
+    // Find the item with the corresponding slug
+    const item = collections.find(collection => collection.attributes.slug === slug);
+
+    const message = "De Correspondent - Collection name";
+    if (item) {
+      response.render('collection', { ...data, item, message });
+    }
+  });
+});
+```
 
 ### Week 2
 
