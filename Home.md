@@ -28,3 +28,4 @@ Peter
 ## Testen
 
 ## Integreren
+![image](https://github.com/Knetters/proof-of-concept/assets/60781257/cd227172-c3cf-4bdd-9fb2-55bef2835ca8)
