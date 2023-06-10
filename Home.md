@@ -44,6 +44,20 @@ app.get('/', (request, response) => {
 ```
 Vanuit de server stuur ik een veriable "message" mee. Dit wordt door EJS weer opgepakt en zo kan je via elke route een ander bericht meegeven. Dit kan je dus ook voor headings, logo enz doen.
 
+#### Data
+Ik heb de data ingeladen via de aangeleverde JSON bestanden. De data werkt nog niet volledig omdat we te maken hebben met meerdere relaties binnen meerdere JSON bestanden. Ik kan echter wel alle titels inladen en doormiddel van een slug kan ik de juiste "detail" pagina voor een podcast in EJS genereren. 
+
+Zo haal ik de data op:
+```javascript
+const collectionsJson = "https://raw.githubusercontent.com/Knetters/proof-of-concept/main/public/dataFiles/collections.json"
+
+// Fetch the data from the url
+fetchJson(collectionsJson).then((data) => {
+  response.render("index", {...data, message});
+});
+```
+En doormiddel van `javascript<a id="<%= collection.attributes.slug %>" href="/collection/<%= collection.attributes.slug %>" class="horizontal-flex-item">`
+
 ### Week 2
 
 ### Week 3
