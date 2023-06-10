@@ -8,7 +8,12 @@ Correspondenten voorzien het nieuws van context en gaan voorbij aan de waan van 
 ### Briefing
 Samen met Duneya, Ivar en Stefan was ik naar de opdrachtgever gegaan. Daar werden we vriendelijk ontvangen door Peter. We gingen zitten in de zonnekamer. Omda de zon fel op de ruimte schijnt was het heel warm dus de naam was ook heel toepasselijk die dag. 
 
-We hebben de kans gekregen om een aantal vragen te stellen over de opdracht en het product dat we moeten maken. Daarna hebben we ellemaal een debriefing gemaakt en één daarvan opgestuurd. Dit was de reactie van Peter.
+We hebben de kans gekregen om een aantal vragen te stellen over de opdracht en het product dat we moeten maken. Daarna hebben we ellemaal een debriefing gemaakt en één daarvan opgestuurd.
+
+![image](https://github.com/Knetters/proof-of-concept/assets/60781257/e6956793-7ba2-4932-ae53-0bf2e5ff0b53)
+
+Hier is te zien dat we elkaars debriefing bekeken hadden en we besloten hadden de debriefing van Stefan op te sturen. Dit was de reactie van Peter.
+
 ```
 Hey team,
 
