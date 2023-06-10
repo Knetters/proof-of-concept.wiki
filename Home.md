@@ -39,9 +39,10 @@ app.get('/', (request, response) => {
 	});
 });
 
+// EJS
 <title><%= message %></title>
 ```
-Vanuit de server stuur ik een veriable message mee
+Vanuit de server stuur ik een veriable "message" mee. Dit wordt door EJS weer opgepakt en zo kan je via elke route een ander bericht meegeven. Dit kan je dus ook voor headings, logo enz doen.
 
 ### Week 2
 
