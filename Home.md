@@ -38,8 +38,8 @@ app.get('/', (request, response) => {
 		response.render("index", {...data, message});
 	});
 });
-
-<title><%= message %></title>```
+```
+<title><%= message %></title>
 
 Vanuit de server stuur ik een veriable message mee
 
