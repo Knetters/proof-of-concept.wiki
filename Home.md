@@ -24,6 +24,12 @@ Peter
 ## Ontwerpen
 
 ## Bouwen
+### Week 1
+In de eerste week wilde ik een skelet staande hebben. Nadat ik wat figma ontwerpen gemaakt heb ben ik met de html, css en javascript begonnen. In de plaats van afbeeldingen voor de podcasts heb ik een background-color gemaakt. Met een duidelijk aangegeven hoogte en breedte zorgt dit ook nog eens voor betere preformance omdat de pagina niet verspringt wanneer de afbeeldingen inladen.
+
+### Week 2
+
+### Week 3
 
 ## Testen
 
