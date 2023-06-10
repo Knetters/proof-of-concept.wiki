@@ -12,7 +12,7 @@ We hebben de kans gekregen om een aantal vragen te stellen over de opdracht en h
 
 ![image](https://github.com/Knetters/proof-of-concept/assets/60781257/e6956793-7ba2-4932-ae53-0bf2e5ff0b53)
 
-Hier is te zien dat we elkaars debriefing bekeken hadden en we besloten hadden de debriefing van Stefan op te sturen. Dit was de reactie van Peter.
+Hier is te zien dat we elkaars debriefing bekeken hadden. We besloten de debriefing van Stefan op te sturen. Dit was de reactie van Peter.
 
 ```
 Hey team,
