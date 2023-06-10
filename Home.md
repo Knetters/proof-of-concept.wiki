@@ -28,7 +28,7 @@ Peter
 In de eerste week wilde ik een skelet staande hebben. Nadat ik wat figma ontwerpen gemaakt heb ben ik met de html, css en javascript begonnen. In de plaats van afbeeldingen voor de podcasts heb ik een background-color gemaakt. Met een duidelijk aangegeven hoogte en breedte zorgt dit ook nog eens voor betere preformance omdat de pagina niet verspringt wanneer de afbeeldingen inladen.
 
 Ik heb aan de serverkant wat nieuws geprobeerd. Ik wilde mijn title van de website met elke pagina veranderen. Omdat mijn head in een partial stond moest ik dit vanuit de server en ejs veranderen.
-````javascript
+```javascript
 // Create a route for the index page
 app.get('/', (request, response) => {
   const message = "De Correspondent - Podcasts";
@@ -38,9 +38,9 @@ app.get('/', (request, response) => {
 		response.render("index", {...data, message});
 	});
 });
-```
-<title><%= message %></title>
 
+<title><%= message %></title>
+```
 Vanuit de server stuur ik een veriable message mee
 
 ### Week 2
