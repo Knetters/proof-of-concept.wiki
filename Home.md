@@ -26,8 +26,7 @@ Peter
 In Figma ben ik op dag één gelijk al gaan ontwerpen. Van Pintrest heb ik was inspiratie materiaal gevonden en doordat we de huidige app van de Correspondent al konden gebruiken heb ik ook veel informatie kunnen toevoegen in mijn ontwerp.
 
 Zo heb ik het ontworpen. Ik ben nog niet helemaal zeker over de progressbar onder de speelbare podcasts.
-![image](https://github.com/Knetters/proof-of-concept/assets/60781257/65026b21-48fa-46f8-93c6-6db4a40e00b1)
-
+![figma](https://github.com/Knetters/proof-of-concept/assets/60781257/49fc5f88-0e6d-49e4-a606-4a8cb8a0a68f)
 
 ## Bouwen
 ### Week 1
