@@ -41,6 +41,7 @@ app.get('/', (request, response) => {
 
 <title><%= message %></title>
 ```
+
 Vanuit de server stuur ik een veriable message mee
 
 ### Week 2
