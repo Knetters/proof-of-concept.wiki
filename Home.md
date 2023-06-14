@@ -116,6 +116,7 @@ app.get('/collection/:slug', (request, response) => {
 ```
 
 ### Week 2
+Ik ben bezig geweest met het inladen van de images en het verbinden met de data. Ik wilde graag de juiste afleveringen uit de juiste collectie inladen doormiddel van een slug en een id. 
 
 ### Week 3
 
