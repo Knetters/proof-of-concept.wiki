@@ -152,6 +152,10 @@ app.get('/collection/:slug', (request, response) => {
   });
 });
 ```
+De afbeeldingen worden op deze manier ingeleverd.
+```javascript
+<img class="recommended-podcast-image-cover" srcset="/public/<%= imageFiles[mainVisuals[item.relationships.mainVisual.data.id]] %>" alt="">
+```
 
 ### Week 3
 
