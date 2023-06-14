@@ -157,6 +157,27 @@ De afbeeldingen worden op deze manier ingeleverd.
 <img class="recommended-podcast-image-cover" srcset="/public/<%= imageFiles[mainVisuals[item.relationships.mainVisual.data.id]] %>" alt="">
 ```
 
+Ik wilde graag een willekeurige collectie als uitgelichte collectie gebruiken. Elke keer als de pagina herstart moet er een andere collectie verschijnen. Ik genereer een willekeurig nummer en dat koppel ik aan een variable. Dit variable stuur ik mee in de data en zo wordt er elke keer een willekeurig item aangegeven. 
+
+```javascript
+<% var randomNumber = Math.floor(Math.random() * 20); %>
+
+  <% if (data && data.length) { %>
+    <!-- Horizontal podcast item for the first element -->
+    <div class="recommended-podcast-container bottom-margin">
+      <a id="<%= data[randomNumber].attributes.slug %>" href="/collection/<%= data[randomNumber].attributes.slug %>">
+        <div class="recommended-podcast">
+          <img class="recommended-podcast-image-cover" srcset="/public/<%= imageFiles[mainVisuals[data[randomNumber].relationships.mainVisual.data.id]] %>" alt="">
+        </div>
+        <p class="recommended-podcast-title"><%= data[randomNumber].attributes.title %></p>
+        <p class="auteur">Naam auteur</p>
+      </a>
+    </div>
+  <% } else { %>
+    <p class="error">Error loading podcasts</p>
+<% } %>
+```
+
 ### Week 3
 
 ## Testen
