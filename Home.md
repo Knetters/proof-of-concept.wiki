@@ -180,6 +180,7 @@ Ik wilde graag een willekeurige collectie als uitgelichte collectie gebruiken. E
 
 ### Week 3
 
+
 ## Testen
 
 ## Integreren
