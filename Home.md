@@ -203,6 +203,42 @@ if (soundList) {
 }
 ```
 
+Ik laat de muziekplaat draaien doormiddel van een combinatie van JavaScript en CSS. Hier is te zien hoe dat werkt. Ik toggle een CSS class met een onlick funcite.
+```javascript
+const selectedPodcast = document.getElementById("selected-podcast");
+const needle = document.getElementById("needle");
+const buttonContent = document.getElementById("button-content");
+
+let isPlaying1 = false;
+
+if(selectedPodcast){
+  document.getElementById("white-play-button").addEventListener("click", rotateToggle);
+
+  function rotateToggle() {
+    selectedPodcast.classList.toggle("rotate");
+    needle.classList.toggle("needle-rotate");
+
+    if (isPlaying1) {
+      buttonContent.innerHTML = `<i class="btn-side-margin fa fa-play" aria-hidden="true"></i> Afspelen`;
+    } else {
+      buttonContent.innerHTML = `<i class="btn-side-margin fa fa-pause" aria-hidden="true"></i> Pauzeren`;
+    }
+
+    isPlaying1 = !isPlaying1;
+  }
+}
+```
+En in CSS heb ik een keyframe wat de plaat laat draaien.
+```css
+.rotate {
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    100% {transform: rotate(360deg);}  
+}
+```
+
 ## Testen
 
 ## Integreren
