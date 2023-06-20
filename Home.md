@@ -245,3 +245,4 @@ En in CSS heb ik een keyframe wat de plaat laat draaien.
 Omdat ik de web-app voor mobiele toestellen bouwde heb ik veel op mijn telefoon getest. De responsive mode in de browser werkt wel maar is niet altijd even accuraat. Ik ben er achter gekomen dat je veel van de browser op je telefoon kan verbergen. Dit is handig als het een web-app is en geen website.
 
 ## Integreren
+Met GitHub kan ik mijn bestanden online bewaren. Omdat ik thuis via een ander apparaat werk is dit heel handig. Met railway kan ik mijn GitHub repo publiceren en er een live voorbeeld van maken. Zo kan je node.js in een serveromgeving draaien.
