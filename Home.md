@@ -115,6 +115,9 @@ app.get('/collection/:slug', (request, response) => {
 });
 ```
 
+Ik heb met mijn groepje gedeeld hoe dit werkt
+![image](https://github.com/Knetters/proof-of-concept/assets/60781257/cd227172-c3cf-4bdd-9fb2-55bef2835ca8)
+
 ### Week 2
 Ik ben bezig geweest met het inladen van de images en het verbinden met de data. Ik wilde graag de juiste afleveringen uit de juiste collectie inladen doormiddel van een slug en een id. 
 
@@ -238,8 +241,7 @@ En in CSS heb ik een keyframe wat de plaat laat draaien.
     100% {transform: rotate(360deg);}  
 }
 ```
-
 ## Testen
+Omdat ik de web-app voor mobiele toestellen bouwde heb ik veel op mijn telefoon getest. De responsive mode in de browser werkt wel maar is niet altijd even accuraat. Ik ben er achter gekomen dat je veel van de browser op je telefoon kan verbergen. Dit is handig als het een web-app is en geen website.
 
 ## Integreren
-![image](https://github.com/Knetters/proof-of-concept/assets/60781257/cd227172-c3cf-4bdd-9fb2-55bef2835ca8)
