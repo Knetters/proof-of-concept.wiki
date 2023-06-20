@@ -179,7 +179,29 @@ Ik wilde graag een willekeurige collectie als uitgelichte collectie gebruiken. E
 ```
 
 ### Week 3
+Ik wilde de laatste week gebruiken voor de laatste detail pagina. Ik wilde een draaiende muziekplaat maken voor de podcast die afgespeeld werdt. Ik heb dit in het begin in een losse pagina gemaakt maar later heb ik dit in de collectie pagina neergezet zodat ik beter uitkom met de data die ik mee stuur. Met JavaScript verberg ik de muziekplaat en haal ik hem tevoorschijn wanneer de gebruiker op een sound klikt.
 
+Met simpele JavaScript zorg ik er voor dat alles werkt.
+```javascript
+const soundPopUp = document.getElementById("sound-pop-up");
+const soundList = document.getElementById("sound-list");
+const windowBack = document.getElementById("windowBack");
+
+if (soundList) {
+  const podcastTitles = document.querySelectorAll(".playable-podcast-title");
+  podcastTitles.forEach((title) => {
+    title.addEventListener("click", soundDetails);
+  });
+
+  function soundDetails() {
+    soundPopUp.classList.toggle("move-down");
+    soundList.classList.toggle("move-left");
+    window.location.href = "#sound";
+
+    windowBack.innerHTML = `<button onclick="revert()" id="back-button" class="back-button"><i class="fa fa-chevron-left" aria-hidden="true"></i></button>Terug naar collectie`;
+  }
+}
+```
 
 ## Testen
 
