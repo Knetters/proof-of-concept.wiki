@@ -34,6 +34,11 @@ Zo heb ik het ontworpen. Ik ben nog niet helemaal zeker over de progressbar onde
 
 ![figma](https://github.com/Knetters/proof-of-concept/assets/60781257/49fc5f88-0e6d-49e4-a606-4a8cb8a0a68f)
 
+### Week 2
+![IMG_6533](https://github.com/Knetters/proof-of-concept/assets/60781257/aaae2e41-dd61-4ae2-a75f-213489ca7ac6)
+
+![IMG_6534](https://github.com/Knetters/proof-of-concept/assets/60781257/6d97ed58-e81f-4d9e-8593-ad01312e8c65)
+
 ## Bouwen
 ### Week 1
 In de eerste week wilde ik een skelet staande hebben. Nadat ik wat figma ontwerpen gemaakt heb ben ik met de html, css en javascript begonnen. In de plaats van afbeeldingen voor de podcasts heb ik een background-color gemaakt. Met een duidelijk aangegeven hoogte en breedte zorgt dit ook nog eens voor betere preformance omdat de pagina niet verspringt wanneer de afbeeldingen inladen.
